@@ -1,3 +1,11 @@
+﻿# GSUK-GIBSON
+
+**This repository is archived.** Archived: the GIBSON snapshot released at GSE UK 2026. The current version, installers and book are at kmilne40/GIBSON.
+
+Go to **https://github.com/kmilne40/GIBSON** for the current version.
+
+---
+
 <div align="center">
 
 <img src="gibson.png" alt="GIBSON Mainframe Simulator" width="160">
@@ -8,9 +16,9 @@
 
 *Practise mainframe operations, investigate weaknesses, run controlled attacks and learn how to detect them, without needing access to a production mainframe.*
 
-**Python 3.10+** · **Linux, macOS and Windows** · **Source and native installer builds** · **Community and educational licence**
+**Python 3.10+** Â· **Linux, macOS and Windows** Â· **Source and native installer builds** Â· **Community and educational licence**
 
-[Quick start](#quick-start-linux) · [Web interfaces](#web-interfaces-and-default-logins) · [Capabilities](#what-can-gibson-do) · [Build installers](#build-for-linux-macos-and-windows) · [Licence](#licence-and-attribution)
+[Quick start](#quick-start-linux) Â· [Web interfaces](#web-interfaces-and-default-logins) Â· [Capabilities](#what-can-gibson-do) Â· [Build installers](#build-for-linux-macos-and-windows) Â· [Licence](#licence-and-attribution)
 
 </div>
 
@@ -264,7 +272,7 @@ Security events, attack outcomes, threat intelligence fixtures and protocol beha
 ## Licence and attribution
 
 **GIBSON was created by Kev Milne.**  
-**Copyright © 2022–2026 Kev Milne.**  
+**Copyright Â© 2022â€“2026 Kev Milne.**  
 **Licensed under the GIBSON Community and Educational Licence, Version 1.0.**
 
 The licence permits specified personal, community, academic and non-commercial educational/research uses, subject to its detailed conditions. **Commercial use and commercial training arrangements require separate permission or licensing.** This is **not** an unrestricted MIT, Apache or GPL licence. Read the complete terms in [`LICENSE.md`](LICENSE.md) before using, modifying or distributing GIBSON.
@@ -279,3 +287,4 @@ Training and mainframe security research: **[OffensiveSec.org](https://offensive
 **GIBSON | Learn the mainframe. Test the controls. Understand the evidence.**
 
 </div>
+
